@@ -1,0 +1,17 @@
+{
+    "name": "Groupement des concessions romandes",
+    "short_name": "“GCR",
+    "description": "application mobile référençant tous les véhicules du groupe GCR",
+    "start_url": "./index.php",
+    "display": "standalone",
+    "orientation": "any",
+    "background_color": "#005097",
+    "lang": "fr",
+    "icons": [
+        {
+            "src": "img/logo.png",
+            "sizes": "144x144",
+            "type": "image/png"
+        }
+    ]
+}
